@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.1
+
+* Close the proxy client's TCP socket when CONNECT or the TLS handshake fails ([#45](https://github.com/mamantoha/http_proxy/pull/45))
+
 ## 0.17.0
 
 * Fix proxy credential leakage to HTTPS origins by sending generated `Proxy-Authorization` headers only during CONNECT, while preserving authentication for plain HTTP proxy requests
